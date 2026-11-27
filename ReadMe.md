@@ -268,6 +268,12 @@ Here are some of the projects I have worked on across software development, auto
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=PeeCee45&theme=github-dark-blue&hide_border=true" alt="GitHub Streak Statistics"/>
 </p>
 
+
+## Contribution Activity
+
+<!-- profilescape:start -->
+<!-- profilescape:end -->
+
 ---
 
 <p align="center">

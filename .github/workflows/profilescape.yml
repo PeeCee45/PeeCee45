@@ -1,0 +1,24 @@
+
+name: Update Contribution Heatmap
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-heatmap:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Generate contribution heatmap
+        uses: chethandvg/profilescape-grid@v1
+        with:
+          readme: README.md
+          theme: aurora
+          modes: dark,light
+          animate: true
+          history: full

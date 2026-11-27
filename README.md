@@ -272,6 +272,12 @@ Here are some of the projects I have worked on across software development, auto
 ## Contribution Activity
 
 <!-- profilescape:start -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PeeCee45/PeeCee45/profilescape-output/grid-dark.svg" />
+  <img src="https://raw.githubusercontent.com/PeeCee45/PeeCee45/profilescape-output/grid-light.svg" alt="Contribution grid: 797 contributions in the last 12 months" width="100%" />
+</picture>
+
 <!-- profilescape:end -->
 
 ---

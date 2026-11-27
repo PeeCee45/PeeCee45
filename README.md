@@ -59,6 +59,27 @@ I enjoy solving complex technical problems, building practical technology soluti
 
 ---
 
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=PeeCee45&theme=github-dark-blue&hide_border=true" alt="GitHub Streak Statistics"/>
+</p>
+
+
+## Contribution Activity
+
+<!-- profilescape:start -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PeeCee45/PeeCee45/profilescape-output/grid-dark.svg" />
+  <img src="https://raw.githubusercontent.com/PeeCee45/PeeCee45/profilescape-output/grid-light.svg" alt="Contribution grid: 797 contributions in the last 12 months" width="100%" />
+</picture>
+
+<!-- profilescape:end -->
+
+---
+
 ## 🛠️ Technical Skills
 
 ### Systems Administration & IT Support
@@ -259,26 +280,6 @@ Here are some of the projects I have worked on across software development, auto
 - Developed software to support the design of timber structures.
 - Technologies: Node.js, HTML, CSS, JavaScript and JSON.
 - Awarded **Best Project** in the Department of Civil Engineering, Michael Okpara University of Agriculture, Umudike.
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=PeeCee45&theme=github-dark-blue&hide_border=true" alt="GitHub Streak Statistics"/>
-</p>
-
-
-## Contribution Activity
-
-<!-- profilescape:start -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PeeCee45/PeeCee45/profilescape-output/grid-dark.svg" />
-  <img src="https://raw.githubusercontent.com/PeeCee45/PeeCee45/profilescape-output/grid-light.svg" alt="Contribution grid: 797 contributions in the last 12 months" width="100%" />
-</picture>
-
-<!-- profilescape:end -->
 
 ---
 

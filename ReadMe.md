@@ -265,11 +265,6 @@ Here are some of the projects I have worked on across software development, auto
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=PeeCee45&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub Statistics"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PeeCee45&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages"/>
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=PeeCee45&theme=github-dark-blue&hide_border=true" alt="GitHub Streak Statistics"/>
 </p>
 
